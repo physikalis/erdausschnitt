@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Erdausschnitt – Physikalis</title>
+<style>
+	body { font-family: system-ui, sans-serif; margin: 1.5rem; background: #FBF8F1; color: #2B2B2B; }
+	h1 { font-size: 1.6rem; margin: 0 0 .3rem; }
+	.hinweis { margin: 0 0 1.2rem; color: #5F5E5A; }
+	.hinweis a { color: #9A4A0C; }
+</style>
+<link rel="stylesheet" href="erdausschnitt.css">
+</head>
+<body>
+<h1>Erdausschnitt</h1>
+<p class="hinweis">Globus oder Ausschnitt der Erde gestalten und als SVG oder PNG speichern. Online auf <a href="https://physikalis.de/werkzeuge/erdausschnitt/">physikalis.de/werkzeuge/erdausschnitt</a>.</p>
+<div class="ph-erde" data-werkzeug="erdausschnitt" data-daten="vendor/world-atlas/" data-sprachen="sprachen/" data-version="0.3.1">
+	<noscript><p>Der Erdausschnitt braucht JavaScript. Er läuft vollständig in deinem Browser; es werden keine Daten übertragen.</p></noscript>
+</div>
+<script src="vendor/d3-array/d3-array.min.js"></script>
+<script src="vendor/d3-geo/d3-geo.min.js"></script>
+<script src="vendor/d3-geo-projection/d3-geo-projection.min.js"></script>
+<script src="vendor/topojson-client/topojson-client.min.js"></script>
+<script src="laender.js"></script>
+<script src="erdausschnitt.js"></script>
+</body>
+</html>
